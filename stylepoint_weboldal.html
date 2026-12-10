@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StylePoint | Fodrászszalon</title>
+<link rel="stylesheet" href="stylepoint_auth.css"></head>
+<body>
+<header><nav class="wrap"><a class="logo" href="#top">✂ StylePoint</a><div class="links"><a href="#szolgaltatasok">Szolgáltatások</a><a href="#fodraszok">Fodrászaink</a><a href="#galeria">Galéria</a><a href="#foglalas">Időpontfoglalás</a></div><div class="auth-actions">
+<button class="auth-link" type="button" data-open-auth="login">Bejelentkezés</button>
+<button class="btn auth-register" type="button" data-open-auth="register">Regisztráció</button>
+</div></nav></header>
+<main id="top">
+<section class="wrap hero"><div><div class="eyebrow">Stílus, ami rólad szól</div><h1>Style<span>Point</span></h1><div class="lead">Fodrászszalon</div><p>Modern frizurák, professzionális ápolás és személyre szabott stílus. Nálunk a megújulás rólad szól.</p><a class="btn" href="#foglalas">Időpontfoglalás</a></div><div class="heroart"><span>✂ StylePoint</span></div></section>
+<section id="szolgaltatasok"><div class="wrap"><div class="center"><div class="eyebrow">Amit kínálunk</div><h2>Szolgáltatásaink</h2><p>Válaszd ki a hozzád illő szolgáltatást!</p></div><div class="cards">
+<article class="card"><div class="symbol">✂️</div><h3>Női hajvágás</h3><p>Személyre szabott vágás és friss forma.</p><div class="price">6 000 Ft-tól</div></article>
+<article class="card"><div class="symbol">💈</div><h3>Férfi hajvágás</h3><p>Klasszikus és modern fazonok.</p><div class="price">4 500 Ft-tól</div></article>
+<article class="card"><div class="symbol">🎨</div><h3>Hajfestés</h3><p>Színfrissítés és egyedi árnyalatok.</p><div class="price">12 000 Ft-tól</div></article></div></div></section>
+<section id="fodraszok"><div class="wrap"><div class="center"><div class="eyebrow">Szakértelem és kreativitás</div><h2>Fodrászaink</h2><p>Ismerd meg férfi fodrászcsapatunkat, és válaszd ki a hozzád illő szakembert.</p></div><div class="cards">
+<article class="card team"><div class="avatar">👨🏻</div><h3>Kovács Márk</h3><p>Vezető fodrász</p></article>
+<article class="card team"><div class="avatar">👨🏽</div><h3>Szabó Bence</h3><p>Barber és férfi hajvágás</p></article>
+<article class="card team"><div class="avatar">👨🏼</div><h3>Nagy Dominik</h3><p>Modern fazonok specialistája</p></article></div></div></section>
+<section class="about"><div class="wrap"><div class="eyebrow">Rólunk</div><h2>Több mint egy hajvágás</h2><p>A StylePoint célja, hogy minden vendégünk jól érezze magát, és olyan frizurával távozzon, amely illik a személyiségéhez. Figyelünk az egyéni igényekre és a minőségi munkára.</p></div></section>
+<section id="galeria"><div class="wrap"><div class="center"><div class="eyebrow">Inspiráció</div><h2>Frizuragaléria</h2><p>Ötletek a következő megújulásodhoz.</p></div><div class="gallery"><div class="tile">Balayage</div><div class="tile">Természetes árnyalatok</div><div class="tile">Vörös tónusok</div><div class="tile">Elegáns hullámok</div><div class="tile">Modern fazon</div><div class="tile">Alkalmi frizura</div></div></div></section>
+<section id="foglalas"><div class="wrap booking"><div><div class="eyebrow">Foglalj egyszerűen</div><h2>Időpontfoglalás</h2><p>Válaszd ki a szolgáltatást, a fodrászt és a megfelelő időpontot. Ez a verzió bemutató prototípus, az adatokat még nem menti adatbázisba.</p><p>✉ info@stylepoint.hu<br>☎ +36 30 123 4567<br>⌖ Szeged, Magyarország</p></div>
+<form id="bookingForm"><div class="fields">
+<div class="field full"><label for="service">Szolgáltatás</label><select id="service" required><option value="">Válassz</option><option>Női hajvágás</option><option>Férfi hajvágás</option><option>Hajfestés</option></select></div>
+<div class="field"><label for="stylist">Fodrász</label><select id="stylist" required><option value="">Válassz</option><option>Kovács Anna</option><option>Tóth Réka</option><option>Nagy Dóra</option></select></div>
+<div class="field"><label for="date">Dátum</label><input id="date" type="date" required></div>
+<div class="field"><label for="time">Időpont</label><select id="time" required><option value="">Válassz</option><option>09:00</option><option>10:00</option><option>11:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option></select></div>
+<div class="field"><label for="name">Teljes név</label><input id="name" required placeholder="Teljes név"></div>
+<div class="field"><label for="email">E-mail-cím</label><input id="email" type="email" required placeholder="nev@email.hu"></div>
+<div class="field full"><label for="phone">Telefonszám</label><input id="phone" type="tel" required placeholder="+36 ..."></div>
+</div><button class="btn wide" type="submit">Foglalási igény elküldése</button><p class="muted">Bemutató funkció: nem küld valódi e-mailt és nem ment adatokat.</p><div id="msg" role="status"></div></form></div></section>
+</main>
+<div class="auth-overlay" id="authOverlay" aria-hidden="true">
+<section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+<button class="auth-close" id="authClose" type="button" aria-label="Bezárás">×</button>
+<div class="eyebrow">STYLEPOINT FIÓK</div><h2 id="authTitle">Bejelentkezés</h2>
+<div class="auth-tabs"><button class="auth-tab active" type="button" data-auth-tab="login">Bejelentkezés</button><button class="auth-tab" type="button" data-auth-tab="register">Regisztráció</button></div>
+<form id="loginForm" class="auth-form">
+<div class="field"><label for="loginEmail">E-mail-cím</label><input id="loginEmail" type="email" autocomplete="email" required placeholder="pelda@email.hu"></div>
+<div class="field"><label for="loginPassword">Jelszó</label><input id="loginPassword" type="password" autocomplete="current-password" required></div>
+<button class="btn wide" type="submit">Bejelentkezés</button></form>
+<form id="registerForm" class="auth-form" hidden>
+<div class="field"><label for="regName">Teljes név</label><input id="regName" autocomplete="name" required></div>
+<div class="field"><label for="regEmail">E-mail-cím</label><input id="regEmail" type="email" autocomplete="email" required></div>
+<div class="field"><label for="regPhone">Telefonszám</label><input id="regPhone" type="tel" autocomplete="tel" required></div>
+<div class="field"><label for="regPass">Jelszó</label><input id="regPass" type="password" minlength="8" autocomplete="new-password" required></div>
+<div class="field"><label for="regPass2">Jelszó megerősítése</label><input id="regPass2" type="password" minlength="8" autocomplete="new-password" required></div>
+<button class="btn wide" type="submit">Fiók létrehozása</button></form>
+<div id="authFeedback" class="auth-feedback" role="status"></div>
+<p class="auth-disclaimer">A felület elkészült. A valódi regisztráció és bejelentkezés az ASP.NET Core backenddel való összekötés után működik.</p>
+</section></div>
+<footer><div class="wrap">© <span id="year"></span> StylePoint · Minden jog fenntartva.</div></footer>
+<script>
+const date=document.getElementById('date');const now=new Date();date.min=new Date(now-now.getTimezoneOffset()*60000).toISOString().slice(0,10);document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();if(!e.currentTarget.reportValidity())return;const d=new Date(date.value+'T12:00:00').toLocaleDateString('hu-HU');const msg=document.getElementById('msg');msg.textContent='Köszönjük, '+document.getElementById('name').value+'! A bemutató szerint a '+document.getElementById('service').value+' szolgáltatásra '+d+', '+document.getElementById('time').value+' időpontra rögzítettük a foglalási igényedet. Ez csak próba-visszajelzés, az adatokat nem mentettük el.';msg.style.display='block';});
+
+const authOverlay=document.getElementById('authOverlay');
+const authFeedback=document.getElementById('authFeedback');
+const loginForm=document.getElementById('loginForm');
+const registerForm=document.getElementById('registerForm');
+function authTab(tab){
+ const login=tab==='login';
+ document.getElementById('authTitle').textContent=login?'Bejelentkezés':'Regisztráció';
+ loginForm.hidden=!login; registerForm.hidden=login; authFeedback.textContent='';
+ document.querySelectorAll('[data-auth-tab]').forEach(b=>b.classList.toggle('active',b.dataset.authTab===tab));
+}
+function openAuth(tab){authTab(tab);authOverlay.classList.add('visible');authOverlay.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');}
+function closeAuth(){authOverlay.classList.remove('visible');authOverlay.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');}
+document.querySelectorAll('[data-open-auth]').forEach(b=>b.addEventListener('click',()=>openAuth(b.dataset.openAuth)));
+document.querySelectorAll('[data-auth-tab]').forEach(b=>b.addEventListener('click',()=>authTab(b.dataset.authTab)));
+document.getElementById('authClose').addEventListener('click',closeAuth);
+authOverlay.addEventListener('click',e=>{if(e.target===authOverlay)closeAuth();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAuth();});
+loginForm.addEventListener('submit',e=>{e.preventDefault();if(loginForm.reportValidity())authFeedback.textContent='A felület működik. A fiók ellenőrzését a backend fogja elvégezni.';});
+registerForm.addEventListener('submit',e=>{
+ e.preventDefault();if(!registerForm.reportValidity())return;
+ if(document.getElementById('regPass').value!==document.getElementById('regPass2').value){document.getElementById('regPass2').setCustomValidity('A két jelszó nem egyezik.');document.getElementById('regPass2').reportValidity();return;}
+ authFeedback.textContent='Az űrlap kitöltése sikeres. A felhasználó mentését a backend fogja elvégezni.';
+});
+document.getElementById('regPass2').addEventListener('input',e=>e.target.setCustomValidity(''));
+
+</script></body></html>
